@@ -1,5 +1,5 @@
             CSS interno e externo
-O CSS é usado para modificar a parte visual do site. Vamos falar hoje sobre dois tipos de CSS, o interno e o externo. O CSS interno é usado com uma tag dentro do <head>, essa tag é: "<style>".
+O CSS é usado para modificar a parte visual do site. Vamos falar hoje sobre dois tipos de CSS, o interno e o externo. O CSS interno é usado com uma tag dentro do head, essa tag é: "<style>".
 Já o Css externo é usado com um arquivo ".css" que é conectado ao html atráves do "<link>" dentro do "<head>", exemplo:<link rel="stylesheet" href="estilo.css">
 
 
